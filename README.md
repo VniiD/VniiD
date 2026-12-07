@@ -55,12 +55,12 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/VniiD/42SP"><img width="32%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-42-foundations.svg" alt="42 São Paulo — projetos consolidados do currículo."></a>
-  <a href="https://github.com/VniiD/.Net_Fundamentos"><img width="32%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-dotnet-foundations.svg" alt=".NET Fundamentos — exercícios e práticas de programação em C#."></a>
-  <a href="https://github.com/VniiD/SplitPay"><img width="32%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-splitpay.svg" alt="SplitPay POS — pagamentos com Pix e cartões, split, Outbox/Kafka e ledger. 85 testes automatizados."></a><br>
-  <a href="https://github.com/VniiD/split-payment-platform"><img width="32%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-split-payment-platform.svg" alt="Split Payment Platform — pagamentos orientados a eventos, idempotência e transactional outbox."></a>
-  <a href="https://github.com/VniiD/Hackathon_Marlabs_XP_G7"><img width="32%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-xp-g7.svg" alt="Plataforma XP G7 — back-end de copiloto financeiro com function calling e transcrição por voz."></a>
-  <a href="https://github.com/VniiD/PIXCore"><img width="32%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-pixcore.svg" alt="PixCore — ledger de partidas dobradas com gRPC/mTLS, PostgreSQL, Kafka e SDK Go."></a>
+  <a href="https://github.com/VniiD/42SP"><img width="49%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-42-foundations.svg" alt="42 São Paulo — projetos consolidados do currículo."></a>
+  <a href="https://github.com/VniiD/.Net_Fundamentos"><img width="49%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-dotnet-foundations.svg" alt=".NET Fundamentos — exercícios e práticas de programação em C#."></a><br>
+  <a href="https://github.com/VniiD/SplitPay"><img width="49%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-splitpay.svg" alt="SplitPay POS — pagamentos com Pix e cartões, split, Outbox/Kafka e ledger. 85 testes automatizados."></a>
+  <a href="https://github.com/VniiD/split-payment-platform"><img width="49%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-split-payment-platform.svg" alt="Split Payment Platform — pagamentos orientados a eventos, idempotência e transactional outbox."></a><br>
+  <a href="https://github.com/VniiD/Hackathon_Marlabs_XP_G7"><img width="49%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-xp-g7.svg" alt="Plataforma XP G7 — back-end de copiloto financeiro com function calling e transcrição por voz."></a>
+  <a href="https://github.com/VniiD/PIXCore"><img width="49%" src="https://raw.githubusercontent.com/VniiD/VniiD/output/project-pixcore.svg" alt="PixCore — ledger de partidas dobradas com gRPC/mTLS, PostgreSQL, Kafka e SDK Go."></a>
 </p>
 
 
