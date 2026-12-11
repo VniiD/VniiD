@@ -1,0 +1,218 @@
+{
+  "updatedAt": "2026-12-11T19:35:57.196Z",
+  "repositoryCount": 15,
+  "totalBytes": 2156264,
+  "languages": [
+    {
+      "language": "Python",
+      "bytes": 773222,
+      "repositories": 6,
+      "projects": [
+        {
+          "name": "42SP",
+          "url": "https://github.com/VniiD/42SP",
+          "bytes": 269864
+        },
+        {
+          "name": "Hackathon_Marlabs_XP_G7",
+          "url": "https://github.com/VniiD/Hackathon_Marlabs_XP_G7",
+          "bytes": 233494
+        },
+        {
+          "name": "Python42SP",
+          "url": "https://github.com/VniiD/Python42SP",
+          "bytes": 122682
+        },
+        {
+          "name": "A_maze_ing",
+          "url": "https://github.com/VniiD/A_maze_ing",
+          "bytes": 62695
+        },
+        {
+          "name": "Fly-in",
+          "url": "https://github.com/VniiD/Fly-in",
+          "bytes": 43893
+        },
+        {
+          "name": "Call_Me_Maybe",
+          "url": "https://github.com/VniiD/Call_Me_Maybe",
+          "bytes": 40594
+        }
+      ],
+      "ratio": 0.358593381886448,
+      "color": "#38BDF8",
+      "dash": "238.83 427.19",
+      "offset": "0.00"
+    },
+    {
+      "language": "C",
+      "bytes": 431998,
+      "repositories": 6,
+      "projects": [
+        {
+          "name": "42SP",
+          "url": "https://github.com/VniiD/42SP",
+          "bytes": 215999
+        },
+        {
+          "name": "Libft",
+          "url": "https://github.com/VniiD/Libft",
+          "bytes": 111258
+        },
+        {
+          "name": "Push_Swap",
+          "url": "https://github.com/VniiD/Push_Swap",
+          "bytes": 42859
+        },
+        {
+          "name": "Codexion",
+          "url": "https://github.com/VniiD/Codexion",
+          "bytes": 32797
+        },
+        {
+          "name": "Printf",
+          "url": "https://github.com/VniiD/Printf",
+          "bytes": 18614
+        },
+        {
+          "name": "Get_Next_Line",
+          "url": "https://github.com/VniiD/Get_Next_Line",
+          "bytes": 10471
+        }
+      ],
+      "ratio": 0.2003455977561189,
+      "color": "#A3E635",
+      "dash": "133.43 532.58",
+      "offset": "238.83"
+    },
+    {
+      "language": "C#",
+      "bytes": 363842,
+      "repositories": 3,
+      "projects": [
+        {
+          "name": "SplitPay",
+          "url": "https://github.com/VniiD/SplitPay",
+          "bytes": 224922
+        },
+        {
+          "name": "split-payment-platform",
+          "url": "https://github.com/VniiD/split-payment-platform",
+          "bytes": 122951
+        },
+        {
+          "name": ".Net_Fundamentos",
+          "url": "https://github.com/VniiD/.Net_Fundamentos",
+          "bytes": 15969
+        }
+      ],
+      "ratio": 0.16873722327136195,
+      "color": "#C084FC",
+      "dash": "112.38 553.64",
+      "offset": "372.26"
+    },
+    {
+      "language": "TypeScript",
+      "bytes": 142466,
+      "repositories": 1,
+      "projects": [
+        {
+          "name": "Hackathon_Marlabs_XP_G7",
+          "url": "https://github.com/VniiD/Hackathon_Marlabs_XP_G7",
+          "bytes": 142466
+        }
+      ],
+      "ratio": 0.06607075942463446,
+      "color": "#F472B6",
+      "dash": "44.00 622.01",
+      "offset": "484.65"
+    },
+    {
+      "language": "Go",
+      "bytes": 131835,
+      "repositories": 1,
+      "projects": [
+        {
+          "name": "PIXCore",
+          "url": "https://github.com/VniiD/PIXCore",
+          "bytes": 131835
+        }
+      ],
+      "ratio": 0.061140472595192424,
+      "color": "#22D3EE",
+      "dash": "40.72 625.30",
+      "offset": "528.65"
+    },
+    {
+      "language": "Outros",
+      "bytes": 312901,
+      "repositories": 12,
+      "projects": [
+        {
+          "name": "SplitPay",
+          "url": "https://github.com/VniiD/SplitPay",
+          "bytes": 118682
+        },
+        {
+          "name": "Hackathon_Marlabs_XP_G7",
+          "url": "https://github.com/VniiD/Hackathon_Marlabs_XP_G7",
+          "bytes": 93751
+        },
+        {
+          "name": "split-payment-platform",
+          "url": "https://github.com/VniiD/split-payment-platform",
+          "bytes": 66597
+        },
+        {
+          "name": "PIXCore",
+          "url": "https://github.com/VniiD/PIXCore",
+          "bytes": 17327
+        },
+        {
+          "name": "42SP",
+          "url": "https://github.com/VniiD/42SP",
+          "bytes": 8272
+        },
+        {
+          "name": "Push_Swap",
+          "url": "https://github.com/VniiD/Push_Swap",
+          "bytes": 1884
+        },
+        {
+          "name": "Libft",
+          "url": "https://github.com/VniiD/Libft",
+          "bytes": 1828
+        },
+        {
+          "name": "Fly-in",
+          "url": "https://github.com/VniiD/Fly-in",
+          "bytes": 1276
+        },
+        {
+          "name": "Call_Me_Maybe",
+          "url": "https://github.com/VniiD/Call_Me_Maybe",
+          "bytes": 1171
+        },
+        {
+          "name": "A_maze_ing",
+          "url": "https://github.com/VniiD/A_maze_ing",
+          "bytes": 909
+        },
+        {
+          "name": "Printf",
+          "url": "https://github.com/VniiD/Printf",
+          "bytes": 752
+        },
+        {
+          "name": "Codexion",
+          "url": "https://github.com/VniiD/Codexion",
+          "bytes": 452
+        }
+      ],
+      "ratio": 0.1451125650662442,
+      "color": "#E879F9",
+      "dash": "96.65 569.37",
+      "offset": "569.37"
+    }
+  ]
+}
